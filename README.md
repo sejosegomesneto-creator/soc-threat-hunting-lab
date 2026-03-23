@@ -43,6 +43,6 @@ Este projeto faz parte do meu desenvolvimento na área de Cibersegurança com fo
 🔗 Autor
 
 José Barbosa
-🔗 LinkedIn: https://www.linkedin.com/in/jose-barbosa-ti
 
+🔗 LinkedIn: https://www.linkedin.com/in/jose-barbosa-ti
 🔗 GitHub: https://github.com/sejosegomesneto-creator
